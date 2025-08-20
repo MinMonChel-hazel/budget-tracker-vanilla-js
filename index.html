@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to the Budget Tracker</h1>
+        <p>Track your expenses and manage your budget effectively.</p>
+
+        <form id="expense-form">
+                <span class="error-message" style="display:none;"></span>
+                <label for="expense-name">Expense Name:</label>
+                <input type="text" id="expense-name">
+                <span class="error-message" id="error-expense-name" style="display:none;color:red;"></span>
+
+                <label for="expense-amount">Amount:</label>
+                <input type="number" id="expense-amount">
+                <span class="error-message" id="error-expense-amount" style="display:none;color:red;"></span>
+
+                <label for="expense-category">Category:</label>
+                <select id="expense-category">
+                <span class="error-message" id="error-expense-category" style="display:none;color:red;"></span>
+                    <option value="">Select Category</option>
+                    <option value="food">Food</option>
+                    <option value="transportation">Transportation</option>
+                    <option value="entertainment">Entertainment</option>
+                    <option value="utilities">Utilities</option>
+                </select>
+
+                <button type="submit">Add Expense</button>
+            </form>
+
+        <div id="expense-list">
+            <h2>Expense List</h2>
+            <table id="expense-table">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                    </tr>
+                </thead>
+                <tbody id="expense-list-items">
+                    <!-- Expense items will be added here dynamically -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
