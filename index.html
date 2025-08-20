@@ -13,6 +13,10 @@
 
         <form id="expense-form">
                 <span class="error-message" style="display:none;"></span>
+                <label for="expense-date">Date:</label>
+                <input type="date" id="expense-date">
+                <span class="error-message" id="error-expense-date" style="display:none;color:red;"></span>
+
                 <label for="expense-name">Expense Name:</label>
                 <input type="text" id="expense-name">
                 <span class="error-message" id="error-expense-name" style="display:none;color:red;"></span>
@@ -39,9 +43,11 @@
             <table id="expense-table">
                 <thead>
                     <tr>
+                        <th>Date</th>
                         <th>Name</th>
                         <th>Amount</th>
                         <th>Category</th>
+                        <th>Actions</th>
                     </tr>
                 </thead>
                 <tbody id="expense-list-items">
